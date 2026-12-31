@@ -1,0 +1,14 @@
+services:
+  hse:
+    build: .
+    ports:
+      - "8787:8787"
+    environment:
+      PORT: 8787
+      DB_PATH: /data/hse.sqlite
+    volumes:
+      - hse-data:/data
+    restart: unless-stopped
+
+volumes:
+  hse-data:
