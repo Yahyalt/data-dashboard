@@ -1,0 +1,12 @@
+{
+  "name": "@hse/api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API and SQLite database for the HSE incident reporting app",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  }
+}
